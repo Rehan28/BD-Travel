@@ -1,0 +1,80 @@
+[
+  {
+    "id": "dest_001",
+    "name": "Bali",
+    "country": "Indonesia",
+    "description": "Experience the enchanting island of Bali with its stunning beaches, ancient temples, lush rice terraces, and vibrant culture. Perfect for relaxation and adventure alike.",
+    "imageUrl": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800",
+    "rating": 4.8,
+    "reviewCount": 2847,
+    "highlights": ["Beautiful Beaches", "Ancient Temples", "Rice Terraces", "Surfing", "Yoga Retreats"],
+    "latitude": -8.3405,
+    "longitude": 115.0920,
+    "isFeatured": true
+  },
+  {
+    "id": "dest_002",
+    "name": "Paris",
+    "country": "France",
+    "description": "The City of Light awaits with its iconic Eiffel Tower, world-class museums, charming cafes, and romantic atmosphere. Immerse yourself in art, culture, and gastronomy.",
+    "imageUrl": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800",
+    "rating": 4.9,
+    "reviewCount": 5621,
+    "highlights": ["Eiffel Tower", "Louvre Museum", "French Cuisine", "Notre Dame", "River Seine"],
+    "latitude": 48.8566,
+    "longitude": 2.3522,
+    "isFeatured": true
+  },
+  {
+    "id": "dest_003",
+    "name": "Tokyo",
+    "country": "Japan",
+    "description": "Discover the perfect blend of tradition and innovation in Tokyo. From ancient temples to neon-lit streets, experience unique Japanese culture, cuisine, and technology.",
+    "imageUrl": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800",
+    "rating": 4.7,
+    "reviewCount": 4132,
+    "highlights": ["Traditional Temples", "Modern Architecture", "Sushi & Ramen", "Cherry Blossoms", "Shopping"],
+    "latitude": 35.6762,
+    "longitude": 139.6503,
+    "isFeatured": true
+  },
+  {
+    "id": "dest_004",
+    "name": "Santorini",
+    "country": "Greece",
+    "description": "Witness breathtaking sunsets from whitewashed buildings perched on volcanic cliffs. Santorini offers crystal-clear waters, delicious Mediterranean cuisine, and romantic ambiance.",
+    "imageUrl": "https://images.unsplash.com/photo-1613395877344-13d4a8e0d49e?w=800",
+    "rating": 4.9,
+    "reviewCount": 3256,
+    "highlights": ["Sunset Views", "White Architecture", "Wine Tasting", "Volcanic Beaches", "Mediterranean Food"],
+    "latitude": 36.3932,
+    "longitude": 25.4615,
+    "isFeatured": true
+  },
+  {
+    "id": "dest_005",
+    "name": "Dubai",
+    "country": "UAE",
+    "description": "Experience luxury and innovation in the desert. From the world's tallest building to indoor skiing, Dubai offers extraordinary shopping, dining, and entertainment.",
+    "imageUrl": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800",
+    "rating": 4.6,
+    "reviewCount": 2891,
+    "highlights": ["Burj Khalifa", "Desert Safari", "Luxury Shopping", "Indoor Skiing", "Modern Architecture"],
+    "latitude": 25.2048,
+    "longitude": 55.2708,
+    "isFeatured": false
+  },
+  {
+    "id": "dest_006",
+    "name": "Maldives",
+    "country": "Maldives",
+    "description": "Paradise on Earth with crystal-clear turquoise waters, pristine white sand beaches, and luxurious overwater bungalows. Perfect for honeymoons and relaxation.",
+    "imageUrl": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800",
+    "rating": 4.9,
+    "reviewCount": 1967,
+    "highlights": ["Overwater Villas", "Snorkeling", "Pristine Beaches", "Luxury Resorts", "Marine Life"],
+    "latitude": 3.2028,
+    "longitude": 73.2207,
+    "isFeatured": true
+  }
+]

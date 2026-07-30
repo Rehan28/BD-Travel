@@ -1,0 +1,114 @@
+[
+  {
+    "id": "tour_001",
+    "name": "Bali Cultural Discovery",
+    "destinationId": "dest_001",
+    "description": "Immerse yourself in Balinese culture with visits to ancient temples, traditional dance performances, and local artisan workshops. Includes rice terrace trek and cooking class.",
+    "imageUrl": "https://images.unsplash.com/photo-1555400082-ce9cfdaaf6db?w=800",
+    "durationDays": 5,
+    "price": 899.00,
+    "currency": "USD",
+    "inclusions": ["Accommodation", "All Meals", "Professional Guide", "Temple Entry Fees", "Cooking Class", "Traditional Dance Show"],
+    "itinerary": [
+      "Day 1: Arrival and Ubud exploration",
+      "Day 2: Rice terraces and water temple visit",
+      "Day 3: Traditional craft workshops",
+      "Day 4: Beach temples and sunset ceremony",
+      "Day 5: Cooking class and departure"
+    ],
+    "rating": 4.8,
+    "reviewCount": 324,
+    "maxGroupSize": 12,
+    "difficulty": "Easy",
+    "isFeatured": true
+  },
+  {
+    "id": "tour_002",
+    "name": "Paris Art & History Tour",
+    "destinationId": "dest_002",
+    "description": "Experience Paris's artistic heritage with guided visits to world-famous museums, historical monuments, and charming neighborhoods. Includes Seine river cruise.",
+    "imageUrl": "https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?w=800",
+    "durationDays": 4,
+    "price": 1250.00,
+    "currency": "USD",
+    "inclusions": ["4-Star Hotel", "Daily Breakfast", "Expert Art Historian Guide", "Skip-the-Line Museum Tickets", "Seine Cruise", "Wine Tasting"],
+    "itinerary": [
+      "Day 1: Louvre Museum and Tuileries Gardens",
+      "Day 2: Eiffel Tower, Arc de Triomphe, Champs-Élysées",
+      "Day 3: Versailles Palace day trip",
+      "Day 4: Montmartre, Sacré-Cœur, and Seine cruise"
+    ],
+    "rating": 4.9,
+    "reviewCount": 567,
+    "maxGroupSize": 15,
+    "difficulty": "Easy",
+    "isFeatured": true
+  },
+  {
+    "id": "tour_003",
+    "name": "Tokyo Modern & Traditional",
+    "destinationId": "dest_003",
+    "description": "Discover the contrasts of Tokyo from ancient temples to futuristic technology. Includes sumo wrestling, sushi-making class, and Mount Fuji day trip.",
+    "imageUrl": "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=800",
+    "durationDays": 6,
+    "price": 1580.00,
+    "currency": "USD",
+    "inclusions": ["Central Hotel", "Breakfast Daily", "English Guide", "Mount Fuji Trip", "Sushi Class", "Sumo Tournament Tickets", "All Transportation"],
+    "itinerary": [
+      "Day 1: Arrival and Shibuya/Harajuku exploration",
+      "Day 2: Traditional temples and gardens",
+      "Day 3: Mount Fuji day trip",
+      "Day 4: Tsukiji Market and sushi-making class",
+      "Day 5: Sumo tournament and Tokyo Tower",
+      "Day 6: Shopping and departure"
+    ],
+    "rating": 4.7,
+    "reviewCount": 412,
+    "maxGroupSize": 10,
+    "difficulty": "Moderate",
+    "isFeatured": false
+  },
+  {
+    "id": "tour_004",
+    "name": "Santorini Island Escape",
+    "destinationId": "dest_004",
+    "description": "Explore the stunning island of Santorini with visits to charming villages, volcanic beaches, and ancient ruins. Includes sunset sailing and wine tasting.",
+    "imageUrl": "https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=800",
+    "durationDays": 3,
+    "price": 780.00,
+    "currency": "USD",
+    "inclusions": ["Cave Hotel", "Breakfast", "Sunset Sailing Cruise", "Winery Tour", "Beach Club Access", "Private Transfers"],
+    "itinerary": [
+      "Day 1: Fira and Oia village exploration",
+      "Day 2: Volcanic beaches and ancient Akrotiri",
+      "Day 3: Winery tour and sunset sailing"
+    ],
+    "rating": 5.0,
+    "reviewCount": 298,
+    "maxGroupSize": 8,
+    "difficulty": "Easy",
+    "isFeatured": true
+  },
+  {
+    "id": "tour_005",
+    "name": "Dubai Luxury Experience",
+    "destinationId": "dest_005",
+    "description": "Experience Dubai's luxury and innovation with desert safaris, skyscraper visits, and traditional souks. Includes Burj Khalifa and dinner cruise.",
+    "imageUrl": "https://images.unsplash.com/photo-1518684079-3c830dcef090?w=800",
+    "durationDays": 4,
+    "price": 1420.00,
+    "currency": "USD",
+    "inclusions": ["5-Star Hotel", "All Meals", "Burj Khalifa Tickets", "Desert Safari", "Dhow Cruise Dinner", "Mall Tours", "Airport Transfers"],
+    "itinerary": [
+      "Day 1: Burj Khalifa and Dubai Mall",
+      "Day 2: Desert safari with BBQ dinner",
+      "Day 3: Traditional souks and gold market",
+      "Day 4: Palm Jumeirah and dhow cruise"
+    ],
+    "rating": 4.6,
+    "reviewCount": 445,
+    "maxGroupSize": 20,
+    "difficulty": "Easy",
+    "isFeatured": false
+  }
+]
