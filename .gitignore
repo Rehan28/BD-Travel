@@ -92,3 +92,6 @@ lint/reports/
 
 # Windows
 Thumbs.db
+
+# Flutter tool state
+.dart_tool/
